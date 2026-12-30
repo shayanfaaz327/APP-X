@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07090d">
+  <meta name="description" content="APP-X — Your work. Your storage. Your AI. Your choice.">
+  <title>APP-X — Coming Soon</title>
+  <style>
+    :root{
+      --bg:#07090d;--panel:#0d1118;--line:#1b2430;--text:#f5f7fa;--muted:#9aa6b2;
+      --accent:#67e8f9;--accent2:#a78bfa;--max:1160px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;background:
+      radial-gradient(circle at 18% 12%,rgba(103,232,249,.12),transparent 28%),
+      radial-gradient(circle at 82% 18%,rgba(167,139,250,.12),transparent 30%),
+      var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      min-height:100vh;
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(calc(100% - 40px),var(--max));margin:auto}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:900;letter-spacing:-.06em;font-size:1.35rem}
+    .brand span{color:var(--accent)}
+    .nav-link{color:var(--muted);font-size:.92rem}
+    .hero{min-height:calc(100vh - 76px);display:grid;place-items:center;padding:60px 0 80px}
+    .hero-inner{text-align:center;max-width:900px}
+    .pill{
+      display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);
+      background:rgba(13,17,24,.7);border-radius:999px;color:#c9d2dc;font-size:.78rem;text-transform:uppercase;letter-spacing:.13em
+    }
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 18px var(--accent)}
+    h1{font-size:clamp(4rem,12vw,9.6rem);line-height:.88;letter-spacing:-.08em;margin:28px 0 22px}
+    .gradient{background:linear-gradient(120deg,#fff 10%,#b9f8ff 48%,#c8bcff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .tagline{font-size:clamp(1.15rem,2.2vw,1.6rem);color:#d9e1e8;max-width:700px;margin:0 auto;line-height:1.5}
+    .sub{color:var(--muted);max-width:660px;margin:20px auto 0;line-height:1.7}
+    .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+    .btn{padding:13px 18px;border-radius:13px;border:1px solid var(--line);font-weight:750}
+    .btn.primary{background:#f6f8fa;color:#06080b;border-color:#f6f8fa}
+    .btn.ghost{background:rgba(255,255,255,.02)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:78px}
+    .card{padding:22px;border:1px solid var(--line);border-radius:20px;background:rgba(13,17,24,.58);backdrop-filter:blur(12px)}
+    .icon{font-size:1.2rem}
+    .card h3{margin:14px 0 8px;font-size:1.05rem}
+    .card p{margin:0;color:var(--muted);line-height:1.65;font-size:.92rem}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:#73808c;font-size:.82rem}
+    @media(max-width:760px){.grid{grid-template-columns:1fr}.wrap{width:min(calc(100% - 28px),var(--max))}.hero{padding-top:40px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">APP<span>-X</span></a>
+      <a class="nav-link" href="https://github.com/shayanfaaz327/APP-X" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+
+    <main class="hero">
+      <div class="hero-inner">
+        <div class="pill"><span class="dot"></span> Private development • Coming soon</div>
+        <h1 class="gradient">APP-X</h1>
+        <p class="tagline">Your work. Your storage. Your AI. Your choice.</p>
+        <p class="sub">
+          A privacy-first, local-first creative and productivity ecosystem.
+          Professional tools, one consistent experience, optional cloud storage,
+          and AI only when you choose it.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary" href="#vision">Explore the vision</a>
+          <a class="btn ghost" href="https://github.com/shayanfaaz327/APP-X" target="_blank" rel="noreferrer">View GitHub</a>
+        </div>
+
+        <section id="vision" class="grid" aria-label="APP-X principles">
+          <article class="card">
+            <div class="icon">🔒</div>
+            <h3>Private by default</h3>
+            <p>Local-first architecture with clear control over accounts, files, storage connections, and AI.</p>
+          </article>
+          <article class="card">
+            <div class="icon">☁️</div>
+            <h3>Your storage</h3>
+            <p>Use local storage or connect providers you already trust. APP-X should not lock your files into one cloud.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🧠</div>
+            <h3>AI is optional</h3>
+            <p>Claude, OpenAI, Gemini, local models, custom endpoints — or no AI at all. You choose.</p>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer>© 2026 APP-X • Built in private. Released deliberately.</footer>
+  </div>
+</body>
+</html>
